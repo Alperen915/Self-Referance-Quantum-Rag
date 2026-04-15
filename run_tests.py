@@ -1,0 +1,1 @@
+import pytest\nimport sys\n\nif __name__ == "__main__":\n    # Run tests and capture the output\n    pytest_args = ['--tb=short', '-q']  # Short traceback and quiet mode\n    result = pytest.main(pytest_args)\n    \n    # Capture the exit code (0 for success, >0 for failures)\n    sys.exit(result)\n
